@@ -1,0 +1,5 @@
+[es] date_format=1, dnt=1, extra_key=1, glossary=2, inconsistent=1, length=1, llm_review=1, markup=1, missing_key=2, number_format=1, placeholder=2, plural=1, punctuation=2, untranslated=2, whitespace=2
+[fr] date_format=1, dnt=1, extra_key=1, glossary=2, inconsistent=1, length=1, llm_review=1, markup=1, missing_key=2, number_format=1, placeholder=2, plural=1, punctuation=2, untranslated=2, whitespace=2
+[id] date_format=1, dnt=1, extra_key=1, glossary=2, inconsistent=1, length=1, llm_review=1, markup=1, missing_key=2, number_format=1, placeholder=2, plural=1, punctuation=2, untranslated=2, whitespace=2
+63 issues; exit code 1 (fail-on=error)
+exit=1

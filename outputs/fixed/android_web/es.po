@@ -1,0 +1,160 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "app_title"
+msgid "Pocketleaf"
+msgstr "Pocketleaf"
+
+msgctxt "greeting"
+msgid "Welcome back, {name}!"
+msgstr "¡Bienvenido de nuevo, {name}!"
+
+msgctxt "save_button"
+msgid "Save"
+msgstr "Guardar"
+
+msgctxt "save_settings_button"
+msgid "Save"
+msgstr "Guardar"
+
+msgctxt "save_goal_button"
+msgid "Save"
+msgstr "Salvar"
+
+msgctxt "cancel_button"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "cancel_dialog"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "cancel_sync"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "add_expense"
+msgid "Add expense"
+msgstr "Añadir gasto"
+
+msgctxt "expense_saved"
+msgid "Expense saved."
+msgstr "Gasto guardado."
+
+msgctxt "delete_confirm"
+msgid "Delete this expense?"
+msgstr "¿Eliminar este gasto?"
+
+msgctxt "receipts_count"
+msgid "{count, plural, one {# receipt} other {# receipts}}"
+msgstr "{count, plural, one {# recibo} other {# recibos}}"
+
+msgctxt "days_left"
+msgid "{count, plural, one {# day left in this budget} other {# days left in this budget}}"
+msgstr "{count, plural, few {Quedan # días en este presupuesto}}"
+
+msgctxt "sync_status"
+msgid "LeafSync last ran %1$s ago."
+msgstr "Leafsync se ejecutó por última vez hace %1$s."
+
+msgctxt "items_synced"
+msgid "Synced %d of %d items"
+msgstr "Synced %d of %d items"
+
+msgctxt "terms_link"
+msgid "By continuing you accept the <a href=\"/terms\">Terms of Use</a>."
+msgstr "Al continuar, aceptas las <a href=\"/terms\">Condiciones de uso."
+
+msgctxt "bold_warning"
+msgid "<b>Warning:</b> this cannot be undone."
+msgstr "<b>Advertencia:</b> esta acción se puede deshacer."
+
+msgctxt "limit_info"
+msgid "Your monthly limit is 1,250.50 credits."
+msgstr "Tu límite mensual es de 1.250,50 créditos."
+
+msgctxt "renewal_date"
+msgid "Pocketleaf Plus renews on 12/31/2026."
+msgstr "Pocketleaf Plus se renueva el 31/12/2026."
+
+msgctxt "upgrade_cta"
+msgid "Upgrade to Pocketleaf Plus"
+msgstr "Mejorar a Pocketleaf Plus ahora mismo para continuar"
+
+msgctxt "account_title"
+msgid "Account"
+msgstr "Cuenta"
+
+msgctxt "account_deleted"
+msgid "Your account was deleted."
+msgstr "Tu cuenta se ha eliminado."
+
+msgctxt "budget_exceeded"
+msgid "You have exceeded your budget by {amount}."
+msgstr "Has superado tu budget en {amount}."
+
+msgctxt "tip_split"
+msgid "Tip: you can actually split one expense across two budgets."
+msgstr "Consejo: en realidad puedes dividir un gasto entre dos presupuestos."
+
+msgctxt "library_title"
+msgid "Receipt library"
+msgstr "Biblioteca de tickets"
+
+msgctxt "archive_note"
+msgid "Old receipts will eventually be archived."
+msgstr "Los recibos antiguos eventualmente se archivarán."
+
+msgctxt "assist_title"
+msgid "Let Pocketleaf assist you"
+msgstr "Deja que Pocketleaf te ayude"
+
+msgctxt "settings_tab"
+msgid "Settings"
+msgstr "Ajustes"
+
+msgctxt "email_label"
+msgid "Email"
+msgstr "Correo electrónico"
+
+msgctxt "ok_button"
+msgid "OK"
+msgstr "Aceptar"
+
+msgctxt "offline_msg"
+msgid "You are offline. Changes will sync with LeafSync later."
+msgstr "Estás sin conexión. Los cambios se sincronizarán con LeafSync más tarde."
+
+msgctxt "continue_button"
+msgid "Continue"
+msgstr "Continuar"
+
+msgctxt "categories_title"
+msgid "Categories"
+msgstr "Categories"
+
+msgctxt "report_ready"
+msgid "Your report for {month} is ready: {total} spent."
+msgstr "Tu informe de {mes} está listo: {total} gastados."
+
+msgctxt "search_hint"
+msgid "Search expenses"
+msgstr "Buscar gastos"
+
+msgctxt "rate_app"
+msgid "Enjoying Pocketleaf? Rate us!"
+msgstr "¿Te gusta Pocketleaf? ¡Valóranos!"
+
+msgctxt "balance_label"
+msgid "Balance: {amount}"
+msgstr "Saldo: {importe}"
+
+msgctxt "security_note"
+msgid "Pocketleaf never asks for your password by email."
+msgstr "Pocketleaf nunca te pedirá tu contraseña por correo electrónico."
+
+msgctxt "promo_banner_2024"
+msgid ""
+msgstr "50% de descuento en Pocketleaf Plus"

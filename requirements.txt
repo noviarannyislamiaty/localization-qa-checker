@@ -1,0 +1,6 @@
+matplotlib
+openpyxl
+pyyaml
+pytest
+# optional, untested real LLM adapter:
+# anthropic

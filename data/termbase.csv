@@ -1,0 +1,13 @@
+source_term,lang,target_term,forbidden,note
+budget,id,anggaran,bujet,Finance term
+budget,es,presupuesto,budget,Finance term
+budget,fr,budget,,Same word in French
+account,id,akun,rekening,"App account, not bank account"
+account,es,cuenta,perfil,App account
+account,fr,compte,profil,App account
+expense,id,pengeluaran,biaya,
+expense,es,gasto,expensa;egreso,
+expense,fr,dépense,frais,
+receipt,id,struk,kuitansi,
+receipt,es,recibo,ticket,
+receipt,fr,reçu,ticket,

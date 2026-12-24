@@ -1,0 +1,24 @@
+Source strings: 40 | target segments: 240
+Injected defects: 132 | detected issues: 126
+Precision 1.000  Recall 0.955  F1 0.977
+  date_format    P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  dnt            P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  extra_key      P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  glossary       P=1.00 R=1.00 (tp=12 fp=0 fn=0)
+  inconsistent   P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  length         P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  llm_review     P=1.00 R=0.50 (tp=6 fp=0 fn=6)
+  markup         P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  missing_key    P=1.00 R=1.00 (tp=12 fp=0 fn=0)
+  number_format  P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  placeholder    P=1.00 R=1.00 (tp=12 fp=0 fn=0)
+  plural         P=1.00 R=1.00 (tp=6 fp=0 fn=0)
+  punctuation    P=1.00 R=1.00 (tp=12 fp=0 fn=0)
+  untranslated   P=1.00 R=1.00 (tp=12 fp=0 fn=0)
+  whitespace     P=1.00 R=1.00 (tp=12 fp=0 fn=0)
+Safe auto-fixes: 36 | issues after auto-fix: 90
+Issues on clean catalogs: 0
+  android_web: {'issues': 63, 'after_autofix': 45, 'ci_exit_code': 1, 'ci_exit_code_after_fix': 1}
+  ios: {'issues': 63, 'after_autofix': 45, 'ci_exit_code': 1, 'ci_exit_code_after_fix': 1}
+Reports written to /home/user/portofolio/harian/2026-12-20/localization-qa-checker/outputs
+Seed sweep (20 seeds): precision mean 1.000 (min 1.000), recall mean 0.954 (range 0.947-0.955)

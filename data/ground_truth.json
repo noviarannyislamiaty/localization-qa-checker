@@ -1,0 +1,926 @@
+[
+  {
+    "lang": "id",
+    "key": "limit_info",
+    "check": "number_format",
+    "description": "source-locale number",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "renewal_date",
+    "check": "date_format",
+    "description": "US date order kept",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "receipts_count",
+    "check": "plural",
+    "description": "'other' renamed to 'one'",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "bold_warning",
+    "check": "markup",
+    "description": "closing tag removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "cancel_button",
+    "check": "inconsistent",
+    "description": "alternative translation",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "archive_note",
+    "check": "llm_review",
+    "description": "false friend 'secara eventual'",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "security_note",
+    "check": "llm_review",
+    "description": "negation flipped (outside offline lexicon)",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "offline_msg",
+    "check": "dnt",
+    "description": "brand 'LeafSync' altered",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "settings_tab",
+    "check": "length",
+    "description": "over UI limit",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "search_hint",
+    "check": "glossary",
+    "description": "'pengeluaran' -> forbidden",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "delete_confirm",
+    "check": "glossary",
+    "description": "'pengeluaran' -> forbidden",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "budget_exceeded",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "sync_status",
+    "check": "placeholder",
+    "description": "printf token dropped",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "tip_split",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "report_ready",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "items_synced",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "terms_link",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "greeting",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "days_left",
+    "check": "whitespace",
+    "description": "trailing space",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "add_expense",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "account_deleted",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "promo_banner_2024",
+    "check": "extra_key",
+    "description": "obsolete key added",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "limit_info",
+    "check": "number_format",
+    "description": "source-locale number",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "renewal_date",
+    "check": "date_format",
+    "description": "US date order kept",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "days_left",
+    "check": "plural",
+    "description": "branches broken",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "terms_link",
+    "check": "markup",
+    "description": "closing tag removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "save_goal_button",
+    "check": "inconsistent",
+    "description": "alternative translation",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "archive_note",
+    "check": "llm_review",
+    "description": "false friend 'eventualmente'",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "bold_warning",
+    "check": "llm_review",
+    "description": "negation flipped (outside offline lexicon)",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "sync_status",
+    "check": "dnt",
+    "description": "brand 'LeafSync' altered",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "upgrade_cta",
+    "check": "length",
+    "description": "over UI limit",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "budget_exceeded",
+    "check": "glossary",
+    "description": "'presupuesto' -> forbidden",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "library_title",
+    "check": "glossary",
+    "description": "'recibo' -> forbidden",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "balance_label",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "report_ready",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "security_note",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "tip_split",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "categories_title",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "items_synced",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "receipts_count",
+    "check": "whitespace",
+    "description": "trailing space",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "search_hint",
+    "check": "whitespace",
+    "description": "trailing space",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "export_csv",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "home_title",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "es",
+    "key": "promo_banner_2024",
+    "check": "extra_key",
+    "description": "obsolete key added",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "limit_info",
+    "check": "number_format",
+    "description": "source-locale number",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "renewal_date",
+    "check": "date_format",
+    "description": "US date order kept",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "days_left",
+    "check": "plural",
+    "description": "branches broken",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "bold_warning",
+    "check": "markup",
+    "description": "closing tag removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "cancel_button",
+    "check": "inconsistent",
+    "description": "alternative translation",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "assist_title",
+    "check": "llm_review",
+    "description": "false friend 'assister'",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "security_note",
+    "check": "llm_review",
+    "description": "negation flipped (outside offline lexicon)",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "rate_app",
+    "check": "dnt",
+    "description": "brand 'Pocketleaf' altered",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "continue_button",
+    "check": "length",
+    "description": "over UI limit",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "library_title",
+    "check": "glossary",
+    "description": "'reçu' -> forbidden",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "receipts_count",
+    "check": "glossary",
+    "description": "'reçu' -> forbidden",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "balance_label",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "sync_status",
+    "check": "placeholder",
+    "description": "printf token dropped",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "account_deleted",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "tip_split",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "terms_link",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "offline_msg",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "greeting",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "expense_saved",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "budget_exceeded",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "ok_button",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "fr",
+    "key": "legacy_onboarding_tip",
+    "check": "extra_key",
+    "description": "obsolete key added",
+    "bundle": "android_web"
+  },
+  {
+    "lang": "id",
+    "key": "limit_info",
+    "check": "number_format",
+    "description": "source-locale number",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "renewal_date",
+    "check": "date_format",
+    "description": "US date order kept",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "days_left",
+    "check": "plural",
+    "description": "'other' renamed to 'one'",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "bold_warning",
+    "check": "markup",
+    "description": "closing tag removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "save_settings_button",
+    "check": "inconsistent",
+    "description": "alternative translation",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "assist_title",
+    "check": "llm_review",
+    "description": "false friend 'mengasistensi'",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "security_note",
+    "check": "llm_review",
+    "description": "negation flipped (outside offline lexicon)",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "sync_status",
+    "check": "dnt",
+    "description": "brand 'LeafSync' altered",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "continue_button",
+    "check": "length",
+    "description": "over UI limit",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "home_title",
+    "check": "glossary",
+    "description": "'anggaran' -> forbidden",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "delete_confirm",
+    "check": "glossary",
+    "description": "'pengeluaran' -> forbidden",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "report_ready",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "balance_label",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "archive_note",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "terms_link",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "items_synced",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "categories_title",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "offline_msg",
+    "check": "whitespace",
+    "description": "trailing space",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "rate_app",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "library_title",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "account_title",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "ios"
+  },
+  {
+    "lang": "id",
+    "key": "promo_banner_2024",
+    "check": "extra_key",
+    "description": "obsolete key added",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "limit_info",
+    "check": "number_format",
+    "description": "source-locale number",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "renewal_date",
+    "check": "date_format",
+    "description": "US date order kept",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "days_left",
+    "check": "plural",
+    "description": "branches broken",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "terms_link",
+    "check": "markup",
+    "description": "closing tag removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "cancel_button",
+    "check": "inconsistent",
+    "description": "alternative translation",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "tip_split",
+    "check": "llm_review",
+    "description": "false friend 'actualmente'",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "bold_warning",
+    "check": "llm_review",
+    "description": "negation flipped (outside offline lexicon)",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "security_note",
+    "check": "dnt",
+    "description": "brand 'Pocketleaf' altered",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "export_csv",
+    "check": "length",
+    "description": "over UI limit",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "account_deleted",
+    "check": "glossary",
+    "description": "'cuenta' -> forbidden",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "archive_note",
+    "check": "glossary",
+    "description": "'recibo' -> forbidden",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "sync_status",
+    "check": "placeholder",
+    "description": "printf token dropped",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "balance_label",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "offline_msg",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "budget_exceeded",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "items_synced",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "categories_title",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "rate_app",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "assist_title",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "upgrade_cta",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "add_expense",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "ios"
+  },
+  {
+    "lang": "es",
+    "key": "promo_banner_2024",
+    "check": "extra_key",
+    "description": "obsolete key added",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "limit_info",
+    "check": "number_format",
+    "description": "source-locale number",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "renewal_date",
+    "check": "date_format",
+    "description": "US date order kept",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "days_left",
+    "check": "plural",
+    "description": "branches broken",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "terms_link",
+    "check": "markup",
+    "description": "closing tag removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "cancel_dialog",
+    "check": "inconsistent",
+    "description": "alternative translation",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "library_title",
+    "check": "llm_review",
+    "description": "false friend 'Librairie'",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "bold_warning",
+    "check": "llm_review",
+    "description": "negation flipped (outside offline lexicon)",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "rate_app",
+    "check": "dnt",
+    "description": "brand 'Pocketleaf' altered",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "upgrade_cta",
+    "check": "length",
+    "description": "over UI limit",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "tip_split",
+    "check": "glossary",
+    "description": "'dépense' -> forbidden",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "delete_confirm",
+    "check": "glossary",
+    "description": "'dépense' -> forbidden",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "budget_exceeded",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "greeting",
+    "check": "placeholder",
+    "description": "placeholder renamed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "offline_msg",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "archive_note",
+    "check": "punctuation",
+    "description": "final period removed",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "security_note",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "sync_status",
+    "check": "untranslated",
+    "description": "target equals source",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "account_deleted",
+    "check": "whitespace",
+    "description": "double space",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "expense_saved",
+    "check": "whitespace",
+    "description": "trailing space",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "app_title",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "add_expense",
+    "check": "missing_key",
+    "description": "key deleted",
+    "bundle": "ios"
+  },
+  {
+    "lang": "fr",
+    "key": "legacy_onboarding_tip",
+    "check": "extra_key",
+    "description": "obsolete key added",
+    "bundle": "ios"
+  }
+]

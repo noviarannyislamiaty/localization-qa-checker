@@ -1,0 +1,133 @@
+bundle,lang,key,check,description
+android_web,id,limit_info,number_format,source-locale number
+android_web,id,renewal_date,date_format,US date order kept
+android_web,id,receipts_count,plural,'other' renamed to 'one'
+android_web,id,bold_warning,markup,closing tag removed
+android_web,id,cancel_button,inconsistent,alternative translation
+android_web,id,archive_note,llm_review,false friend 'secara eventual'
+android_web,id,security_note,llm_review,negation flipped (outside offline lexicon)
+android_web,id,offline_msg,dnt,brand 'LeafSync' altered
+android_web,id,settings_tab,length,over UI limit
+android_web,id,search_hint,glossary,'pengeluaran' -> forbidden
+android_web,id,delete_confirm,glossary,'pengeluaran' -> forbidden
+android_web,id,budget_exceeded,placeholder,placeholder renamed
+android_web,id,sync_status,placeholder,printf token dropped
+android_web,id,tip_split,punctuation,final period removed
+android_web,id,report_ready,punctuation,final period removed
+android_web,id,items_synced,untranslated,target equals source
+android_web,id,terms_link,untranslated,target equals source
+android_web,id,greeting,whitespace,double space
+android_web,id,days_left,whitespace,trailing space
+android_web,id,add_expense,missing_key,key deleted
+android_web,id,account_deleted,missing_key,key deleted
+android_web,id,promo_banner_2024,extra_key,obsolete key added
+android_web,es,limit_info,number_format,source-locale number
+android_web,es,renewal_date,date_format,US date order kept
+android_web,es,days_left,plural,branches broken
+android_web,es,terms_link,markup,closing tag removed
+android_web,es,save_goal_button,inconsistent,alternative translation
+android_web,es,archive_note,llm_review,false friend 'eventualmente'
+android_web,es,bold_warning,llm_review,negation flipped (outside offline lexicon)
+android_web,es,sync_status,dnt,brand 'LeafSync' altered
+android_web,es,upgrade_cta,length,over UI limit
+android_web,es,budget_exceeded,glossary,'presupuesto' -> forbidden
+android_web,es,library_title,glossary,'recibo' -> forbidden
+android_web,es,balance_label,placeholder,placeholder renamed
+android_web,es,report_ready,placeholder,placeholder renamed
+android_web,es,security_note,punctuation,final period removed
+android_web,es,tip_split,punctuation,final period removed
+android_web,es,categories_title,untranslated,target equals source
+android_web,es,items_synced,untranslated,target equals source
+android_web,es,receipts_count,whitespace,trailing space
+android_web,es,search_hint,whitespace,trailing space
+android_web,es,export_csv,missing_key,key deleted
+android_web,es,home_title,missing_key,key deleted
+android_web,es,promo_banner_2024,extra_key,obsolete key added
+android_web,fr,limit_info,number_format,source-locale number
+android_web,fr,renewal_date,date_format,US date order kept
+android_web,fr,days_left,plural,branches broken
+android_web,fr,bold_warning,markup,closing tag removed
+android_web,fr,cancel_button,inconsistent,alternative translation
+android_web,fr,assist_title,llm_review,false friend 'assister'
+android_web,fr,security_note,llm_review,negation flipped (outside offline lexicon)
+android_web,fr,rate_app,dnt,brand 'Pocketleaf' altered
+android_web,fr,continue_button,length,over UI limit
+android_web,fr,library_title,glossary,'reçu' -> forbidden
+android_web,fr,receipts_count,glossary,'reçu' -> forbidden
+android_web,fr,balance_label,placeholder,placeholder renamed
+android_web,fr,sync_status,placeholder,printf token dropped
+android_web,fr,account_deleted,punctuation,final period removed
+android_web,fr,tip_split,punctuation,final period removed
+android_web,fr,terms_link,untranslated,target equals source
+android_web,fr,offline_msg,untranslated,target equals source
+android_web,fr,greeting,whitespace,double space
+android_web,fr,expense_saved,whitespace,double space
+android_web,fr,budget_exceeded,missing_key,key deleted
+android_web,fr,ok_button,missing_key,key deleted
+android_web,fr,legacy_onboarding_tip,extra_key,obsolete key added
+ios,id,limit_info,number_format,source-locale number
+ios,id,renewal_date,date_format,US date order kept
+ios,id,days_left,plural,'other' renamed to 'one'
+ios,id,bold_warning,markup,closing tag removed
+ios,id,save_settings_button,inconsistent,alternative translation
+ios,id,assist_title,llm_review,false friend 'mengasistensi'
+ios,id,security_note,llm_review,negation flipped (outside offline lexicon)
+ios,id,sync_status,dnt,brand 'LeafSync' altered
+ios,id,continue_button,length,over UI limit
+ios,id,home_title,glossary,'anggaran' -> forbidden
+ios,id,delete_confirm,glossary,'pengeluaran' -> forbidden
+ios,id,report_ready,placeholder,placeholder renamed
+ios,id,balance_label,placeholder,placeholder renamed
+ios,id,archive_note,punctuation,final period removed
+ios,id,terms_link,punctuation,final period removed
+ios,id,items_synced,untranslated,target equals source
+ios,id,categories_title,untranslated,target equals source
+ios,id,offline_msg,whitespace,trailing space
+ios,id,rate_app,whitespace,double space
+ios,id,library_title,missing_key,key deleted
+ios,id,account_title,missing_key,key deleted
+ios,id,promo_banner_2024,extra_key,obsolete key added
+ios,es,limit_info,number_format,source-locale number
+ios,es,renewal_date,date_format,US date order kept
+ios,es,days_left,plural,branches broken
+ios,es,terms_link,markup,closing tag removed
+ios,es,cancel_button,inconsistent,alternative translation
+ios,es,tip_split,llm_review,false friend 'actualmente'
+ios,es,bold_warning,llm_review,negation flipped (outside offline lexicon)
+ios,es,security_note,dnt,brand 'Pocketleaf' altered
+ios,es,export_csv,length,over UI limit
+ios,es,account_deleted,glossary,'cuenta' -> forbidden
+ios,es,archive_note,glossary,'recibo' -> forbidden
+ios,es,sync_status,placeholder,printf token dropped
+ios,es,balance_label,placeholder,placeholder renamed
+ios,es,offline_msg,punctuation,final period removed
+ios,es,budget_exceeded,punctuation,final period removed
+ios,es,items_synced,untranslated,target equals source
+ios,es,categories_title,untranslated,target equals source
+ios,es,rate_app,whitespace,double space
+ios,es,assist_title,whitespace,double space
+ios,es,upgrade_cta,missing_key,key deleted
+ios,es,add_expense,missing_key,key deleted
+ios,es,promo_banner_2024,extra_key,obsolete key added
+ios,fr,limit_info,number_format,source-locale number
+ios,fr,renewal_date,date_format,US date order kept
+ios,fr,days_left,plural,branches broken
+ios,fr,terms_link,markup,closing tag removed
+ios,fr,cancel_dialog,inconsistent,alternative translation
+ios,fr,library_title,llm_review,false friend 'Librairie'
+ios,fr,bold_warning,llm_review,negation flipped (outside offline lexicon)
+ios,fr,rate_app,dnt,brand 'Pocketleaf' altered
+ios,fr,upgrade_cta,length,over UI limit
+ios,fr,tip_split,glossary,'dépense' -> forbidden
+ios,fr,delete_confirm,glossary,'dépense' -> forbidden
+ios,fr,budget_exceeded,placeholder,placeholder renamed
+ios,fr,greeting,placeholder,placeholder renamed
+ios,fr,offline_msg,punctuation,final period removed
+ios,fr,archive_note,punctuation,final period removed
+ios,fr,security_note,untranslated,target equals source
+ios,fr,sync_status,untranslated,target equals source
+ios,fr,account_deleted,whitespace,double space
+ios,fr,expense_saved,whitespace,trailing space
+ios,fr,app_title,missing_key,key deleted
+ios,fr,add_expense,missing_key,key deleted
+ios,fr,legacy_onboarding_tip,extra_key,obsolete key added

@@ -1,0 +1,19 @@
+source_lang: en
+brands:
+- Pocketleaf Plus
+- Pocketleaf
+- LeafSync
+ui_limits:
+  save_button: 12
+  cancel_button: 12
+  continue_button: 14
+  settings_tab: 12
+  account_title: 12
+  add_expense: 22
+  upgrade_cta: 30
+  export_csv: 16
+  ok_button: 8
+max_expansion_ratio: 2.0
+allow_untranslated:
+- Email
+- OK

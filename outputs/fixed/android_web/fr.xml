@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Pocketleaf</string>
+    <string name="home_title">Votre budget en un coup d\'œil</string>
+    <string name="greeting">Bon retour, {name} !</string>
+    <string name="save_button">Enregistrer</string>
+    <string name="save_settings_button">Enregistrer</string>
+    <string name="save_goal_button">Enregistrer</string>
+    <string name="cancel_button">Abandonner</string>
+    <string name="cancel_dialog">Annuler</string>
+    <string name="cancel_sync">Annuler</string>
+    <string name="add_expense">Ajouter une dépense</string>
+    <string name="expense_saved">Dépense enregistrée.</string>
+    <string name="delete_confirm">Supprimer cette dépense ?</string>
+    <plurals name="receipts_count">
+        <item quantity="one"># ticket</item>
+        <item quantity="other"># reçus</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="few">Il reste # jours dans ce budget</item>
+    </plurals>
+    <string name="sync_status">LeafSync s\'est exécuté il y a .</string>
+    <string name="items_synced">%d éléments sur %d synchronisés</string>
+    <string name="terms_link"><![CDATA[By continuing you accept the <a href=\"/terms\">Terms of Use</a>.]]></string>
+    <string name="bold_warning"><![CDATA[<b>Attention : cette action est irréversible.]]></string>
+    <string name="limit_info">Votre limite mensuelle est de 1 250,50 crédits.</string>
+    <string name="renewal_date">Pocketleaf Plus se renouvelle le 31/12/2026.</string>
+    <string name="upgrade_cta">Passer à Pocketleaf Plus</string>
+    <string name="account_title">Compte</string>
+    <string name="account_deleted">Votre compte a été supprimé.</string>
+    <string name="tip_split">Astuce : en fait, vous pouvez répartir une dépense sur deux budgets.</string>
+    <string name="library_title">Bibliothèque de tickets</string>
+    <string name="archive_note">Les anciens reçus seront finalement archivés.</string>
+    <string name="assist_title">Laissez Pocketleaf vous assister</string>
+    <string name="export_csv">Exporter en CSV</string>
+    <string name="settings_tab">Réglages</string>
+    <string name="email_label">E-mail</string>
+    <string name="offline_msg">You are offline. Changes will sync with LeafSync later.</string>
+    <string name="continue_button">Continuer maintenant pour continuer</string>
+    <string name="categories_title">Catégories</string>
+    <string name="report_ready">Votre rapport pour {month} est prêt : {total} dépensés.</string>
+    <string name="search_hint">Rechercher des dépenses</string>
+    <string name="rate_app">Vous aimez Feuille de Poche ? Notez-nous !</string>
+    <string name="balance_label">Solde : {montant}</string>
+    <string name="security_note">Pocketleaf vous demande toujours votre mot de passe par e-mail.</string>
+    <string name="legacy_onboarding_tip">Glissez pour supprimer une dépense</string>
+</resources>
